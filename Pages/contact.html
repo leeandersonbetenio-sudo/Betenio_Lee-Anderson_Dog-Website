@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Pawsome Pets</title>
+    <link rel="stylesheet" href="../FinalsFonts.css">
+</head>
+<body>
+    <header class="contact-header">
+        <p class="contact-eyebrow">PAWSOME PETS PRESENTS</p>
+        <h1>Contact Us</h1>
+        <p class="contact-intro">
+            Have a question about dogs, the website, or responsible pet care?
+            Send Andy a message below.
+        </p>
+    </header>
+
+    <nav class="navbar contact-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Doh%20house.png" class="hover-image" alt="">
+            <p>HOME</p>
+        </a>
+        <a href="about.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Meh.png" class="hover-image" alt="">
+            <p>ABOUT ME</p>
+        </a>
+        <a href="dog%20breeds.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/grup%20of%20dugs.png" class="hover-image" alt="">
+            <p>DOG BREEDS</p>
+        </a>
+        <a href="contact.html" class="nav-button" aria-current="page">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(1).png" class="hover-image" alt="">
+            <p>CONTACT</p>
+        </a>
+        <a href="getting%20a%20dog.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(2).png" class="hover-image" alt="">
+            <p>GETTING A DOG</p>
+        </a>
+        <a href="dog%20care.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(3).png" class="hover-image" alt="">
+            <p>DOG CARE</p>
+        </a>
+        <a href="gallery.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(4).png" class="hover-image" alt="">
+            <p>GALLERY</p>
+        </a>
+        <a href="#faq" class="nav-button">
+            <span class="paw" aria-hidden="true">?</span>
+            <p>HELP / FAQ</p>
+        </a>
+    </nav>
+
+    <main class="contact-main">
+        <section class="contact-details" aria-labelledby="contact-details-title">
+            <h2 id="contact-details-title">Let's Talk Dogs</h2>
+            <p>
+                Pawsome Pets is for dog lovers who want to learn more about breeds,
+                adoption, and everyday care.
+            </p>
+
+            <div class="contact-detail">
+                <span aria-hidden="true">🐶</span>
+                <div>
+                    <h3>Website</h3>
+                    <p>Pawsome Pets</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span aria-hidden="true">📍</span>
+                <div>
+                    <h3>Location</h3>
+                    <p>Philippines</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span aria-hidden="true">💬</span>
+                <div>
+                    <h3>Topics</h3>
+                    <p>Dogs, breeds, adoption, and dog care</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-card" aria-labelledby="contact-form-title">
+            <h2 id="contact-form-title">Send a Message</h2>
+            <p class="contact-form-note">Fields marked required must be completed. Your browser will explain any missing or invalid entries.</p>
+            <form class="contact-form" method="post">
+                <div class="form-group">
+                    <label for="name">Name (required)</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" minlength="2" maxlength="80" aria-describedby="name-hint" required>
+                    <small class="form-hint" id="name-hint">Enter 2 to 80 characters.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email (required)</label>
+                    <input type="email" id="email" name="email" placeholder="Andybelss@example.com" autocomplete="email" aria-describedby="email-hint" required>
+                    <small class="form-hint" id="email-hint">Enter a valid email address.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone number (optional)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+63 976 342 6752" autocomplete="tel" pattern="[0-9()+ -]{7,20}" aria-describedby="phone-hint">
+                    <small class="form-hint" id="phone-hint">If provided, use 7 to 20 digits, spaces, or + ( ) - characters.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Topic (required)</label>
+                    <select id="topic" name="topic" aria-describedby="topic-hint" required>
+                        <option value="" selected disabled>Choose a topic</option>
+                        <option value="general">General question</option>
+                        <option value="breeds">Dog breeds</option>
+                        <option value="adoption">Getting a dog</option>
+                        <option value="care">Dog care</option>
+                    </select>
+                    <small class="form-hint" id="topic-hint">Choose the topic that best matches your question.</small>
+                </div>
+
+                <fieldset class="form-choice-group" aria-describedby="reply-hint">
+                    <legend>Preferred reply method (required)</legend>
+                    <div class="form-choice-options">
+                        <label for="reply-email"><input type="radio" id="reply-email" name="reply_method" value="email" required> Email</label>
+                        <label for="reply-phone"><input type="radio" id="reply-phone" name="reply_method" value="phone"> Phone</label>
+                    </div>
+                    <small class="form-hint" id="reply-hint">Choose one. Add your phone number above if you prefer a phone reply.</small>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Message (required)</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Write your message here..." minlength="10" maxlength="1000" aria-describedby="message-hint" required></textarea>
+                    <small class="form-hint" id="message-hint">Enter 10 to 1,000 characters.</small>
+                </div>
+
+                <button type="submit" class="contact-submit">Send Message</button>
+            </form>
+        </section>
+
+        <section class="contact-faq" id="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Help &amp; Frequently Asked Questions</h2>
+            <div class="contact-faq-list">
+                <article class="faq-item">
+                    <h3>How do I choose a dog breed?</h3>
+                    <p>Consider your time, living space, activity level, grooming needs, and the dog's individual temperament. Meet dogs and ask a shelter or responsible breeder questions before deciding.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What should I prepare before getting a dog?</h3>
+                    <p>Plan for food, safe shelter, daily exercise, training, routine veterinary care, and ongoing costs. Make sure everyone in your household is ready to help care for the dog.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What does a dog need every day?</h3>
+                    <p>Dogs need fresh water, suitable food, exercise, attention, a safe place to rest, and care suited to their age, health, and breed.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Is this website a substitute for veterinary advice?</h3>
+                    <p>No. This site offers general information. Contact a veterinarian for advice about a dog's health, symptoms, or treatment.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="contact-footer">
+        <p>🐾 Pawsome Pets</p>
+        <p>Made with love for dogs and the people who adore them.</p>
+        <p>If you're 6ft tall and muscular contact me!</p>
+    </footer>
+</body>
+</html>
