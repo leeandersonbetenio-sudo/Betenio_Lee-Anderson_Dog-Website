@@ -1,1 +1,1116 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Pawsome Pets</title>
+    <link rel="stylesheet" href="../FinalsFonts.css">
+
+</head>
+<body>
+    <header class="about-header">
+        <p>PAWSOME PETS PRESENTS</p>
+        <h1>Behind the Paws</h1>
+
+        <div class="navbar about-nav">
+        <a href="../index.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Doh%20house.png" class="hover-image">
+            <p>HOME</p>
+        </a>
+        <a href="about.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Meh.png" class="hover-image">
+            <p>ABOUT ME</p>
+        </a>
+        <a href="dog%20breeds.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/grup%20of%20dugs.png" class="hover-image">
+            <p>DOG BREEDS</p>
+        </a>
+        <a href="contact.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(1).png" class="hover-image">
+            <p>CONTACT</p>
+        </a>
+        <a href="getting%20a%20dog.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(2).png" class="hover-image">
+            <p>GETTING A DOG</p>
+        </a>
+        <a href="dog%20care.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(3).png" class="hover-image">
+            <p>DOG CARE</p>
+        </a>
+        <a href="gallery.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(4).png" class="hover-image">
+            <p>GALLERY</p>
+        </a>
+        <a href="contact.html#faq" class="nav-button">
+            <span class="paw" aria-hidden="true">?</span>
+            <p>HELP / FAQ</p>
+        </a>
+
+    </div>
+    </header>
+
+    
+
+    <main id="my-story" class="about-main">
+        <section class="about-hero" aria-labelledby="about-title">
+            <img class="about-avatar" src="C:\Users\Lee Anderson Betenio\Desktop\HUMCOM1\HUMCOM1_IDA-3_Betenio_Lee Anderson\Images\download.jpg" alt="Portrait">
+            <div class="about-copy">
+                <p class="about-kicker">MEET THE DOG LOVER</p>
+            <h2 id="about-title">Hi! I'm Andy.</h2>
+                <p>
+                    Welcome to my website! I created this little corner to share
+                    useful and interesting information about dogs and responsible
+                    dog ownership.
+                </p>
+                <p>
+                    Whether you're discovering a breed or learning how to care for
+                    a pup, I hope you find something here that makes life with dogs
+                    even more pawsome.
+                </p>
+
+            </div>
+        </section>
+
+        <section class="about-sections" aria-labelledby="about-sections-title">
+            <article class="about-section">
+                <span aria-hidden="true"></span>
+                <h3>Every pup is unique</h3>
+                <p>Dogs have their own personalities, needs, and ways of showing affection.</p>
+            </article>
+            <article class="about-section">
+                <span aria-hidden="true"></span>
+                <h3>Care with kindness</h3>
+                <p>Good information helps us give our companions patience, care, and respect.</p>
+            </article>
+            <article class="about-section">
+                <span aria-hidden="true"></span>
+                <h3>Keep learning</h3>
+                <p>This site is a place to explore breeds, dog care, and life with a furry friend.</p>
+            </article>
+        </section>
+
+        <aside class="personalize-note">
+            <h1>I really like dogs</h1>
+           <p> My name is Lee Anderson or just Andy, I love dogs and I have 4 dogs. I have 2 shih tszus, 2 corgi dog breeds. Ever since I was a kid I really liked dogs, especially big dogs and in the future I plan on getting a german shepperd and a golden retriever. They are just so cute and lovely and most of my work done in school are mostly dog based. They are very cute. Luvvet woof woof</p>
+        </aside>
+    </main>
+
+    <footer class="about-footer">
+        <p>🐾 Pawsome Pets</p>
+        <p>Made with love for dogs and the people who adore them.</p>
+    </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Pawsome Pets</title>
+    <link rel="stylesheet" href="../FinalsFonts.css">
+</head>
+<body>
+    <header class="contact-header">
+        <p class="contact-eyebrow">PAWSOME PETS PRESENTS</p>
+        <h1>Contact Us</h1>
+        <p class="contact-intro">
+            Have a question about dogs, the website, or responsible pet care?
+            Send Andy a message below.
+        </p>
+    </header>
+
+    <nav class="navbar contact-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Doh%20house.png" class="hover-image" alt="">
+            <p>HOME</p>
+        </a>
+        <a href="about.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Meh.png" class="hover-image" alt="">
+            <p>ABOUT ME</p>
+        </a>
+        <a href="dog%20breeds.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/grup%20of%20dugs.png" class="hover-image" alt="">
+            <p>DOG BREEDS</p>
+        </a>
+        <a href="contact.html" class="nav-button" aria-current="page">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(1).png" class="hover-image" alt="">
+            <p>CONTACT</p>
+        </a>
+        <a href="getting%20a%20dog.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(2).png" class="hover-image" alt="">
+            <p>GETTING A DOG</p>
+        </a>
+        <a href="dog%20care.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(3).png" class="hover-image" alt="">
+            <p>DOG CARE</p>
+        </a>
+        <a href="gallery.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(4).png" class="hover-image" alt="">
+            <p>GALLERY</p>
+        </a>
+        <a href="#faq" class="nav-button">
+            <span class="paw" aria-hidden="true">?</span>
+            <p>HELP / FAQ</p>
+        </a>
+    </nav>
+
+    <main class="contact-main">
+        <section class="contact-details" aria-labelledby="contact-details-title">
+            <h2 id="contact-details-title">Let's Talk Dogs</h2>
+            <p>
+                Pawsome Pets is for dog lovers who want to learn more about breeds,
+                adoption, and everyday care.
+            </p>
+
+            <div class="contact-detail">
+                <span aria-hidden="true">🐶</span>
+                <div>
+                    <h3>Website</h3>
+                    <p>Pawsome Pets</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span aria-hidden="true">📍</span>
+                <div>
+                    <h3>Location</h3>
+                    <p>Philippines</p>
+                </div>
+            </div>
+
+            <div class="contact-detail">
+                <span aria-hidden="true">💬</span>
+                <div>
+                    <h3>Topics</h3>
+                    <p>Dogs, breeds, adoption, and dog care</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-form-card" aria-labelledby="contact-form-title">
+            <h2 id="contact-form-title">Send a Message</h2>
+            <p class="contact-form-note">Fields marked required must be completed. Your browser will explain any missing or invalid entries.</p>
+            <form class="contact-form" method="post">
+                <div class="form-group">
+                    <label for="name">Name (required)</label>
+                    <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" minlength="2" maxlength="80" aria-describedby="name-hint" required>
+                    <small class="form-hint" id="name-hint">Enter 2 to 80 characters.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email (required)</label>
+                    <input type="email" id="email" name="email" placeholder="Andybelss@example.com" autocomplete="email" aria-describedby="email-hint" required>
+                    <small class="form-hint" id="email-hint">Enter a valid email address.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone number (optional)</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+63 976 342 6752" autocomplete="tel" pattern="[0-9()+ -]{7,20}" aria-describedby="phone-hint">
+                    <small class="form-hint" id="phone-hint">If provided, use 7 to 20 digits, spaces, or + ( ) - characters.</small>
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Topic (required)</label>
+                    <select id="topic" name="topic" aria-describedby="topic-hint" required>
+                        <option value="" selected disabled>Choose a topic</option>
+                        <option value="general">General question</option>
+                        <option value="breeds">Dog breeds</option>
+                        <option value="adoption">Getting a dog</option>
+                        <option value="care">Dog care</option>
+                    </select>
+                    <small class="form-hint" id="topic-hint">Choose the topic that best matches your question.</small>
+                </div>
+
+                <fieldset class="form-choice-group" aria-describedby="reply-hint">
+                    <legend>Preferred reply method (required)</legend>
+                    <div class="form-choice-options">
+                        <label for="reply-email"><input type="radio" id="reply-email" name="reply_method" value="email" required> Email</label>
+                        <label for="reply-phone"><input type="radio" id="reply-phone" name="reply_method" value="phone"> Phone</label>
+                    </div>
+                    <small class="form-hint" id="reply-hint">Choose one. Add your phone number above if you prefer a phone reply.</small>
+                </fieldset>
+
+                <div class="form-group">
+                    <label for="message">Message (required)</label>
+                    <textarea id="message" name="message" rows="6" placeholder="Write your message here..." minlength="10" maxlength="1000" aria-describedby="message-hint" required></textarea>
+                    <small class="form-hint" id="message-hint">Enter 10 to 1,000 characters.</small>
+                </div>
+
+                <button type="submit" class="contact-submit">Send Message</button>
+            </form>
+        </section>
+
+        <section class="contact-faq" id="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Help &amp; Frequently Asked Questions</h2>
+            <div class="contact-faq-list">
+                <article class="faq-item">
+                    <h3>How do I choose a dog breed?</h3>
+                    <p>Consider your time, living space, activity level, grooming needs, and the dog's individual temperament. Meet dogs and ask a shelter or responsible breeder questions before deciding.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What should I prepare before getting a dog?</h3>
+                    <p>Plan for food, safe shelter, daily exercise, training, routine veterinary care, and ongoing costs. Make sure everyone in your household is ready to help care for the dog.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>What does a dog need every day?</h3>
+                    <p>Dogs need fresh water, suitable food, exercise, attention, a safe place to rest, and care suited to their age, health, and breed.</p>
+                </article>
+                <article class="faq-item">
+                    <h3>Is this website a substitute for veterinary advice?</h3>
+                    <p>No. This site offers general information. Contact a veterinarian for advice about a dog's health, symptoms, or treatment.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="contact-footer">
+        <p>🐾 Pawsome Pets</p>
+        <p>Made with love for dogs and the people who adore them.</p>
+        <p>If you're 6ft tall and muscular contact me!</p>
+    </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Breeds | Pawsome Pets</title>
+    <link rel="stylesheet" href="../FinalsFonts.css">
+</head>
+<body>
+    <nav class="navbar home-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Doh%20house.png" class="hover-image" alt="">
+            <p>HOME</p>
+        </a>
+        <a href="about.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Meh.png" class="hover-image" alt="">
+            <p>ABOUT ME</p>
+        </a>
+        <a href="dog%20breeds.html" class="nav-button" aria-current="page">
+            <span class="paw">🐾</span>
+            <img src="../Images/grup%20of%20dugs.png" class="hover-image" alt="">
+            <p>DOG BREEDS</p>
+        </a>
+        <a href="contact.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(1).png" class="hover-image" alt="">
+            <p>CONTACT</p>
+        </a>
+        <a href="getting%20a%20dog.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(2).png" class="hover-image" alt="">
+            <p>GETTING A DOG</p>
+        </a>
+        <a href="dog%20care.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(3).png" class="hover-image" alt="">
+            <p>DOG CARE</p>
+        </a>
+        <a href="gallery.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(4).png" class="hover-image" alt="">
+            <p>GALLERY</p>
+        </a>
+        <a href="contact.html#faq" class="nav-button">
+            <span class="paw" aria-hidden="true">?</span>
+            <p>HELP / FAQ</p>
+        </a>
+    </nav>
+
+    <main id="breed-list" class="breed-section">
+        <div class="section-heading">
+            <h2>Meet the good dogs</h2>
+            <p>A few fan favorites to get you started 🐾</p>
+        </div>
+
+        <div class="breed-grid">
+            <article class="breed-card">
+                <img src="../Images/Labrador_Retriever_16798a14-893e-4250-b2e5-5c794be5a9aa.webp" alt="Labrador Retriever">
+                <div class="breed-card-content">
+                    <p class="breed-traits">PLAYFUL · PEOPLE-LOVING</p>
+                    <h3>Labrador Retriever</h3>
+                    <p>Friendly, clever, and usually ready for a game or an adventure with their favorite people.</p>
+                    <p>They are companionable housemates who bond with the whole family, and they socialize well with neighbor dogs and humans alike. But don't mistake his easygoing personality for low energy: The Lab is an enthusiastic athlete that requires lots of exercise, like swimming and marathon games of fetch, to keep physically and mentally fit.</p>
+                    <div class="breed-facts">
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐕</span>
+                            <h4>Height</h4>
+                            <p>21.5–24.5 inches</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">⚖️</span>
+                            <h4>Weight</h4>
+                            <p>55–80 pounds</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">♡</span>
+                            <h4>Lifespan</h4>
+                            <p>10–12 years</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🎨</span>
+                            <h4>Colors</h4>
+                            <p>Yellow, Chocolate, Black</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🏠</span>
+                            <h4>Suitable for</h4>
+                            <p>Active families or singles, house with a yard</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐾</span>
+                            <h4>Temperament</h4>
+                            <p>Friendly, kind, confident, energetic, loveable, playful, smart</p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="breed-card">
+                <img src="../Images/Golden_Retriever_ff6fc601-2f07-46ac-b9c6-205a3f56b6ba.webp" alt="Golden Retriever">
+                <div class="breed-card-content">
+                    <p class="breed-traits">GENTLE · EAGER TO LEARN</p>
+                    <h3>Golden Retriever</h3>
+                    <p>Often affectionate and enthusiastic, Goldens enjoy exercise, games, and spending time with family.</p>
+                    <p>The Golden Retriever is often described as being the best breed for first-time owners and the best all-round breed for any owner, although no single breed is the best choice for all owners. The Retriever is intelligent and easy to train, loving and loyal, and its use in a wide variety of service dog roles points to its empathy, understanding, intelligence, and eagerness to please.</p>
+                    <div class="breed-facts">
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐕</span>
+                            <h4>Height</h4>
+                            <p>21.5–24 inches</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">⚖️</span>
+                            <h4>Weight</h4>
+                            <p>55–75 pounds</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">♡</span>
+                            <h4>Lifespan</h4>
+                            <p>10–12 years</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🎨</span>
+                            <h4>Colors</h4>
+                            <p>Gold and Cream</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🏠</span>
+                            <h4>Suitable for</h4>
+                            <p>Active families or singles, first time owners or experienced owners</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐾</span>
+                            <h4>Temperament</h4>
+                            <p>Friendly, kind, confident, energetic, loveable, playful, smart</p>
+                        </div>
+                </div>
+            </article>
+
+            <article class="breed-card">
+                <img src="../Images/German_Shepherd_6c3e0407-95fe-4acd-946a-215146e24680.webp" alt="German Shepherd">
+                <div class="breed-card-content">
+                    <p class="breed-traits">BRIGHT · ACTIVE</p>
+                    <h3>German Shepherd</h3>
+                    <p>Intelligent and energetic. Regular training, exercise, and mental challenges help them thrive.</p>
+                    <p>German Shepherd Dogs, or GSDs, consistently rank among the nation’s top breeds, and they are perfect pets for a broad group of hopeful owners. Find out if the German Shepherd is the right dog for you as we discuss their temperament and traits.</p>
+                    <div class="breed-facts">
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐕</span>
+                            <h4>Height</h4>
+                            <p>22–26 inches</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">⚖️</span>
+                            <h4>Weight</h4>
+                            <p>50–90 pounds</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">♡</span>
+                            <h4>Lifespan</h4>
+                            <p>9–13 years</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🎨</span>
+                            <h4>Colors</h4>
+                            <p>Black, Tan, Sable, Red, White, Blue, Liver, Bi-color, Tri-color</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🏠</span>
+                            <h4>Suitable for</h4>
+                            <p>Active families or singles, house with a yard, experienced owners</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐾</span>
+                            <h4>Temperament</h4>
+                            <p>Loyal, confident, courageous, intelligent, watchful, alert, trainable</p>
+                        </div>
+                </div>
+            </article>
+
+            <article class="breed-card">
+                <img src="../Images/Beagle_21735cb7-47ff-405d-b113-b0bab7433bee.webp" alt="Beagle">
+                <div class="breed-card-content">
+                    <p class="breed-traits">CURIOUS · SCENT-DRIVEN</p>
+                    <h3>Beagle</h3>
+                    <p>A sociable explorer with a powerful nose, a cheerful spirit, and a talent for following interesting smells.</p>
+                    <p>The Beagle is a popular dog, well known for their droopy ears and doe-eyed expressions. They come in various colors, though they are most easily recognized in tan, black, and white. The Beagle’s adorable appearance may draw eyes, but their personality wins over hearts. Beagles are friendly companions with merry dispositions. Their incessant curiosity ensures that no day with them is ever dull.</p>
+                    <div class="breed-facts">
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐕</span>
+                            <h4>Height</h4>
+                            <p>13–15 inches</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">⚖️</span>
+                            <h4>Weight</h4>
+                            <p>20–30 pounds</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">♡</span>
+                            <h4>Lifespan</h4>
+                            <p>12–15 years</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🎨</span>
+                            <h4>Colors</h4>
+                            <p>Tan, Black, White, Lemon, Red, Blue, Tri-color, Bi-color</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🏠</span>
+                            <h4>Suitable for</h4>
+                            <p>Active families or singles, house with a yard, experienced owners</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐾</span>
+                            <h4>Temperament</h4>
+                            <p>Friendly, curious, merry, clever, loving, playful, smart</p>
+                        </div>
+                </div>
+            </article>
+
+            <article class="breed-card">
+                <img src="../Images/Poodle.webp" alt="Poodle">
+                <div class="breed-card-content">
+                    <p class="breed-traits">SMART · CURLY-COATED</p>
+                    <h3>Poodle</h3>
+                    <p>Quick to learn and full of energy, Poodles come in different sizes and need regular coat care.</p>
+                    <p>Poodles may be stereotypically “sassy.” However, they are actually exceptionally athletic. These large, intelligent dogs are known for their curly coats. Originally built for retrieving, these dogs are still very active and intelligent today. They learn things very quickly, but they can be prone to boredom.</p>
+                    <div class="breed-facts">
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐕</span>
+                            <h4>Height</h4>
+                            <p>10–24 inches</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">⚖️</span>
+                            <h4>Weight</h4>
+                            <p>6–70 pounds</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">♡</span>
+                            <h4>Lifespan</h4>
+                            <p>12–15 years</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🎨</span>
+                            <h4>Colors</h4>
+                            <p>Black, White, Apricot, Cream, Silver, Blue, Red, Brown, Gray, Silver Beige, Silver Black, Silver Brown, Silver Gray, Silver Red, Silver White</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🏠</span>
+                            <h4>Suitable for</h4>
+                            <p>Active families or singles, house with a yard, experienced owners</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐾</span>
+                            <h4>Temperament</h4>
+                            <p>Intelligent, active, alert, trainable, loving, playful, smart</p>
+                        </div>
+                </div>
+            </article>
+
+            <article class="breed-card">
+                <img src="../Images/Shih_Tzu_5bb3b225-be8d-4e1f-a137-186d94f0cb86.webp" alt="Shih Tzu">
+                <div class="breed-card-content">
+                    <p class="breed-traits">AFFECTIONATE · COMPANION</p>
+                    <h3>Shih Tzu</h3>
+                    <p>A small, loving companion who enjoys being close to people and needs regular grooming.</p>
+                    <p>Poodles may be stereotypically “sassy.” However, they are actually exceptionally athletic. These large, intelligent dogs are known for their curly coats. Originally built for retrieving, these dogs are still very active and intelligent today. They learn things very quickly, but they can be prone to boredom.</p>
+                    <div class="breed-facts">
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐕</span>
+                            <h4>Height</h4>
+                            <p>9–10.5 inches</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">⚖️</span>
+                            <h4>Weight</h4>
+                            <p>9–16 pounds</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">♡</span>
+                            <h4>Lifespan</h4>
+                            <p>10–18 years</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🎨</span>
+                            <h4>Colors</h4>
+                            <p>Black, White, Brindle, Gold, Red, Silver, Blue, Brown, Gray, Cream, Fawn, Sable, Tri-color, Bi-color</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🏠</span>
+                            <h4>Suitable for</h4>
+                            <p>Families or singles, house with a yard or apartment living, first time owners or experienced owners</p>
+                        </div>
+                        <div class="breed-fact">
+                            <span class="fact-icon" aria-hidden="true">🐾</span>
+                            <h4>Temperament</h4>
+                            <p>Lively, alert, affectionate, playful, outgoing, loving, smart</p>
+                        </div>
+                </div>
+            </article>
+        </div>
+
+        <aside class="breed-note">
+            <strong>Good to know:</strong> Every dog is an individual. Think about your time, space, and lifestyle—not just a breed's reputation—when choosing a companion.
+        </aside>
+    </main>
+
+    <footer class="breed-footer">
+        <p>🐾 Pawsome Pets</p>
+        <p>Every pup deserves a loving home.</p>
+    </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Care | Pawsome Pets</title>
+    <link rel="stylesheet" href="../FinalsFonts.css">
+</head>
+<body>
+    <header class="guide-header">
+        <p class="guide-eyebrow">PAWSOME PETS PRESENTS</p>
+        <h1>Dog Care</h1>
+        <p class="guide-intro">
+            A few everyday essentials to help your dog stay healthy, comfortable,
+            safe, and happy.
+        </p>
+    </header>
+
+    <nav class="navbar guide-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Doh%20house.png" class="hover-image" alt="">
+            <p>HOME</p>
+        </a>
+        <a href="about.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Meh.png" class="hover-image" alt="">
+            <p>ABOUT ME</p>
+        </a>
+        <a href="dog%20breeds.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/grup%20of%20dugs.png" class="hover-image" alt="">
+            <p>DOG BREEDS</p>
+        </a>
+        <a href="contact.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(1).png" class="hover-image" alt="">
+            <p>CONTACT</p>
+        </a>
+        <a href="getting%20a%20dog.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(2).png" class="hover-image" alt="">
+            <p>GETTING A DOG</p>
+        </a>
+        <a href="dog%20care.html" class="nav-button" aria-current="page">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(3).png" class="hover-image" alt="">
+            <p>DOG CARE</p>
+        </a>
+        <a href="gallery.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(4).png" class="hover-image" alt="">
+            <p>GALLERY</p>
+        </a>
+        <a href="contact.html#faq" class="nav-button">
+            <span class="paw" aria-hidden="true">?</span>
+            <p>HELP / FAQ</p>
+        </a>
+    </nav>
+
+    <main class="guide-main">
+        <section class="guide-section" aria-labelledby="food-water">
+            <div class="guide-section-heading">
+                <span class="guide-number" aria-hidden="true">1</span>
+                <h2 id="food-water">Food &amp; Water</h2>
+            </div>
+            <p>
+                Choose a complete, balanced dog food that suits your dog’s age,
+                size, and health. Follow feeding guidance and ask your veterinarian
+                if you have questions about portions or diet changes.
+            </p>
+            <p>Keep clean, fresh water available throughout the day.</p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="exercise">
+            <div class="guide-section-heading">
+                <span class="guide-number" aria-hidden="true">2</span>
+                <h2 id="exercise">Exercise &amp; Enrichment</h2>
+            </div>
+            <p>
+                Give your dog regular walks, play, and opportunities to explore.
+                Adjust activity to their age, health, and energy level, and include
+                rest breaks.
+            </p>
+            <p>
+                Training games, sniffing activities, and safe puzzle toys can provide
+                mental stimulation as well as physical exercise.
+            </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="grooming">
+            <div class="guide-section-heading">
+                <span class="guide-number" aria-hidden="true">3</span>
+                <h2 id="grooming">Grooming &amp; Hygiene</h2>
+            </div>
+            <p>
+                Brush your dog’s coat as needed, bathe when necessary, and keep nails
+                trimmed. Regularly check ears, skin, and paws for changes.
+            </p>
+            <p>
+                Dental care matters too. Ask your veterinarian about safe ways to
+                care for your dog’s teeth.
+            </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="veterinary-care">
+            <div class="guide-section-heading">
+                <span class="guide-number" aria-hidden="true">4</span>
+                <h2 id="veterinary-care">Veterinary Care</h2>
+            </div>
+            <p>
+                Schedule routine veterinary checkups and follow professional advice
+                about vaccinations, parasite prevention, and other health needs.
+            </p>
+            <p>
+                Contact a veterinarian if you notice a sudden change in appetite,
+                behavior, or wellbeing.
+            </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="training">
+            <div class="guide-section-heading">
+                <span class="guide-number" aria-hidden="true">5</span>
+                <h2 id="training">Training &amp; Socialization</h2>
+            </div>
+            <p>
+                Use patient, reward-based training and keep routines consistent.
+                Introduce your dog gradually to new people, places, and experiences
+                in a way that feels safe for them.
+            </p>
+        </section>
+
+        <section class="guide-section" aria-labelledby="safety">
+            <div class="guide-section-heading">
+                <span class="guide-number" aria-hidden="true">6</span>
+                <h2 id="safety">Safety &amp; Comfort</h2>
+            </div>
+            <p>
+                Provide a comfortable place to rest, keep dangerous household items
+                out of reach, and use secure leads or fencing outdoors. Make sure
+                your dog has proper identification in case they get lost.
+            </p>
+        </section>
+    </main>
+
+    <footer class="guide-footer">
+        <p>🐾 Pawsome Pets</p>
+        <p>Good care is built from small, thoughtful habits every day.</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Gallery | Pawsome Pets</title>
+    <link rel="stylesheet" href="../FinalsFonts.css">
+</head>
+<body>
+    <nav class="navbar home-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Doh%20house.png" class="hover-image" alt="">
+            <p>HOME</p>
+        </a>
+        <a href="about.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Meh.png" class="hover-image" alt="">
+            <p>ABOUT ME</p>
+        </a>
+        <a href="dog%20breeds.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/grup%20of%20dugs.png" class="hover-image" alt="">
+            <p>DOG BREEDS</p>
+        </a>
+        <a href="contact.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(1).png" class="hover-image" alt="">
+            <p>CONTACT</p>
+        </a>
+        <a href="getting%20a%20dog.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(2).png" class="hover-image" alt="">
+            <p>GETTING A DOG</p>
+        </a>
+        <a href="dog%20care.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(3).png" class="hover-image" alt="">
+            <p>DOG CARE</p>
+        </a>
+        <a href="gallery.html" class="nav-button" aria-current="page">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(4).png" class="hover-image" alt="">
+            <p>GALLERY</p>
+        </a>
+        <a href="contact.html#faq" class="nav-button">
+            <span class="paw" aria-hidden="true">?</span>
+            <p>HELP / FAQ</p>
+        </a>
+    </nav>
+
+    <header class="gallery-heading">
+        <h1>Dog Gallery</h1>
+        <p>A collection of lovely dogs. Add your own notes in the open space below each photo.</p>
+    </header>
+
+    <main class="gallery-main">
+        <section class="dog-gallery" aria-label="Dog photo gallery">
+            <article class="gallery-item">
+                <img src="../Images/Labrador_Retriever_16798a14-893e-4250-b2e5-5c794be5a9aa.webp" alt="Labrador Retriever">
+                <div class="gallery-info-space">RAWR ITS SO CUTE! Its a combination of two of my fav dog breeds</div>
+            </article>
+            <article class="gallery-item">
+                <img src="../Images/Golden_Retriever_ff6fc601-2f07-46ac-b9c6-205a3f56b6ba.webp" alt="Golden Retriever">
+                <div class="gallery-info-space">Fun fact! I actually wanted a golden retriever when I was little because I like the color of their fur. They looked like angels sent from heaven AHAHHAHA</div>
+            </article>
+            <article class="gallery-item">
+                <img src="../Images/German_Shepherd_6c3e0407-95fe-4acd-946a-215146e24680.webp" alt="German Shepherd">
+                <div class="gallery-info-space">This is a dog breed im saving up for, I also want a golden retriever but I want a german sheperd first, because 1 I like german men, 2. I like their ears when they hear something and they get up. and lastly I wanna name it Gerry</div>
+            </article>
+            <article class="gallery-item">
+                <img src="../Images/Beagle_21735cb7-47ff-405d-b113-b0bab7433bee.webp" alt="Beagle">
+                <div class="gallery-info-space">Honestly im not much of a big fan of small dogs, their cute and I like them but I much prefer the big dogs but small dogs are nice too</div>
+            </article>
+            <article class="gallery-item">
+                <img src="../Images/Poodle.webp" alt="Poodle">
+                <div class="gallery-info-space">This a dog breed my mother wants so I added it here since its also one of the popular breeds, Its pretty</div>
+            </article>
+            <article class="gallery-item">
+                <img src="../Images/Shih_Tzu_5bb3b225-be8d-4e1f-a137-186d94f0cb86.webp" alt="Shih Tzu">
+                <div class="gallery-info-space">Shiz tzu are practically my families signature pet since we always had a shih tzu when I was growing up. And funny enough they always almost have the same names which is Ace AHHAHAHAHA</div>
+            </article>
+        </section>
+    </main>
+
+    <footer class="gallery-footnote">
+        <p><small>Photo note: Add photo credits here when needed.</small></p>
+    </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Getting a Dog | Pawsome Pets</title>
+    <link rel="stylesheet" href="../FinalsFonts.css">
+</head>
+<body>
+    <header class="getting-header">
+        <p class="getting-eyebrow">PAWSOME PETS PRESENTS</p>
+        <h1>Getting a Dog</h1>
+        <p class="getting-intro">
+            Choosing a dog is a big decision. Consider your home, daily routine,
+            family, and care needs before welcoming a new companion.
+        </p>
+    </header>
+
+    <nav class="navbar getting-nav" aria-label="Main navigation">
+        <a href="../index.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Doh%20house.png" class="hover-image" alt="">
+            <p>HOME</p>
+        </a>
+        <a href="about.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/Meh.png" class="hover-image" alt="">
+            <p>ABOUT ME</p>
+        </a>
+        <a href="dog%20breeds.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/grup%20of%20dugs.png" class="hover-image" alt="">
+            <p>DOG BREEDS</p>
+        </a>
+        <a href="contact.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(1).png" class="hover-image" alt="">
+            <p>CONTACT</p>
+        </a>
+        <a href="getting%20a%20dog.html" class="nav-button" aria-current="page">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(2).png" class="hover-image" alt="">
+            <p>GETTING A DOG</p>
+        </a>
+        <a href="dog%20care.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(3).png" class="hover-image" alt="">
+            <p>DOG CARE</p>
+        </a>
+        <a href="gallery.html" class="nav-button">
+            <span class="paw">🐾</span>
+            <img src="../Images/download%20(4).png" class="hover-image" alt="">
+            <p>GALLERY</p>
+        </a>
+        <a href="contact.html#faq" class="nav-button">
+            <span class="paw" aria-hidden="true">?</span>
+            <p>HELP / FAQ</p>
+        </a>
+    </nav>
+
+    <main class="getting-main">
+        <section class="getting-section" aria-labelledby="living-space">
+            <div class="getting-section-heading">
+                <span class="getting-number" aria-hidden="true">1</span>
+                <h2 id="living-space">Your Living Space</h2>
+            </div>
+            <p>
+                Your home environment plays a major role in determining which dog
+                breed will thrive with you. While some dogs adapt well to smaller
+                spaces, others require room to run, explore, and burn off energy daily.
+            </p>
+
+            <div class="getting-topic">
+                <h3>Apartment or condo living</h3>
+                <p>
+                    Smaller or lower-energy breeds often adjust better to limited
+                    space. However, size alone does not determine suitability. Some
+                    small breeds are surprisingly high-energy and vocal. Look for
+                    breeds known for moderate exercise needs and adaptable temperaments.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Homes with yards</h3>
+                <p>
+                    A fenced yard provides space for exercise, but it does not replace
+                    daily walks, training, and mental stimulation. Many active breeds
+                    such as sporting and herding dogs need structured activity beyond
+                    backyard time.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Noise considerations</h3>
+                <p>
+                    If you share walls with neighbors, consider breeds less prone to
+                    excessive barking. Sound tolerance is an often-overlooked factor
+                    when choosing a dog breed.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Climate factors</h3>
+                <p>
+                    Thick-coated breeds may struggle in hot climates, while
+                    short-coated breeds may need extra protection in cold regions.
+                    Matching coat type to your environment improves long-term comfort
+                    and health.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Quick Living Space Checklist</h3>
+                <ul class="getting-checklist">
+                    <li>Do you have room for a large crate if needed?</li>
+                    <li>Are there stairs that may affect a large or senior dog?</li>
+                    <li>Is outdoor space safely enclosed?</li>
+                    <li>Can you commit to daily exercise outside your home?</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="getting-section" aria-labelledby="activity-level">
+            <div class="getting-section-heading">
+                <span class="getting-number" aria-hidden="true">2</span>
+                <h2 id="activity-level">Your Activity Level</h2>
+            </div>
+            <p>
+                One of the most common reasons dogs are rehomed is a mismatch in
+                energy level. Choosing the right dog breed means honestly evaluating
+                how active you are—not how active you hope to become.
+            </p>
+            <div class="getting-topic">
+                <h3>High-energy breeds</h3>
+                <p>
+                    Sporting, herding, and working breeds often require significant
+                    daily physical exercise and mental stimulation. Without it, they
+                    may develop unwanted behaviors such as excessive barking, digging,
+                    or destructive chewing. These dogs thrive with owners who enjoy
+                    hiking, running, structured training, or dog sports.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Moderate-energy breeds</h3>
+                <p>
+                    Many companion and non-sporting breeds fall into this category.
+                    They enjoy daily walks and playtime but are generally content
+                    relaxing indoors after their exercise needs are met.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Lower-energy breeds</h3>
+                <p>
+                    Some breeds are naturally calmer and more relaxed. While all dogs
+                    need exercise, certain breeds are more adaptable to quieter
+                    households and shorter activity sessions.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Mental stimulation matters</h3>
+                <p>
+                    Exercise is not only physical. Intelligent breeds require
+                    problem-solving, training sessions, scent work, or interactive
+                    toys to stay balanced and content.
+                </p>
+            </div>
+        </section>
+
+        <section class="getting-section" aria-labelledby="family-children">
+            <div class="getting-section-heading">
+                <span class="getting-number" aria-hidden="true">3</span>
+                <h2 id="family-children">Family &amp; Children</h2>
+            </div>
+            <p>
+                If you have children, selecting the right dog breed requires careful
+                thought. While many breeds are known for being family-friendly,
+                temperament, training, and supervision all play critical roles in
+                creating a safe and positive environment.
+            </p>
+            <div class="getting-topic">
+                <h3>Gentle and patient breeds</h3>
+                <p>
+                    Some breeds are known for their tolerant and affectionate nature,
+                    making them popular choices for families with children. However,
+                    no breed is automatically “child-proof.” Early socialization and
+                    ongoing training are essential.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Energy compatibility</h3>
+                <p>
+                    High-energy dogs may enjoy active households, but very young
+                    children can become overwhelmed by large, excitable breeds.
+                    Matching a dog’s size and enthusiasm level to your children’s ages
+                    helps prevent accidents.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Supervision matters</h3>
+                <p>
+                    Even the most reliable dog should never be left unsupervised with
+                    young children. Teaching both the dog and the child respectful
+                    boundaries creates long-term harmony.
+                </p>
+            </div>
+        </section>
+
+        <section class="getting-section" aria-labelledby="grooming-needs">
+            <div class="getting-section-heading">
+                <span class="getting-number" aria-hidden="true">4</span>
+                <h2 id="grooming-needs">Grooming Needs</h2>
+            </div>
+            <p>
+                Every dog requires grooming, but the level of care varies widely
+                between breeds. Understanding grooming needs before bringing a dog
+                home prevents unexpected time commitments and expenses.
+            </p>
+            <div class="getting-topic">
+                <h3>Low-maintenance coats</h3>
+                <p>
+                    Short-coated breeds may require minimal brushing and occasional
+                    baths. However, even short-haired dogs shed and benefit from
+                    routine care.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>High-maintenance coats</h3>
+                <p>
+                    Long-haired or double-coated breeds often need regular brushing
+                    to prevent matting. Some breeds require professional grooming
+                    every 4–8 weeks, which can significantly add to long-term costs.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Shedding considerations</h3>
+                <p>
+                    Seasonal shedding can surprise new owners. Heavy shedders require
+                    more frequent cleaning and brushing. If allergies are a concern,
+                    researching coat type is essential.
+                </p>
+            </div>
+            <div class="getting-topic">
+                <h3>Beyond coat care</h3>
+                <p>
+                    Grooming also includes nail trimming, ear cleaning, dental care,
+                    and regular health checks. Some breeds are more prone to ear
+                    infections or dental issues due to physical traits.
+                </p>
+            </div>
+        </section>
+
+        <section class="getting-section" aria-labelledby="allergy">
+            <div class="getting-section-heading">
+                <span class="getting-number" aria-hidden="true">5</span>
+                <h2 id="allergy">Allergy</h2>
+            </div>
+            <p>
+                Before adopting a dog, check whether you or anyone who will share the
+                home has dog allergies. If you are unsure, consult a healthcare
+                professional before bringing a dog home.
+            </p>
+        </section>
+    </main>
+
+    <footer class="getting-footer">
+        <p>🐾 Pawsome Pets</p>
+        <p>Take time to find the right fit for you and your future dog.</p>
+    </footer>
+</body>
+</html>
+
