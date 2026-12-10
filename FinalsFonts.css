@@ -1,0 +1,1247 @@
+@font-face {
+    font-family: 'LazyDog';
+    src: url('C:\Users\Lee Anderson Betenio\Desktop\lazy_dog.ttf') format('truetype');
+}
+
+ 
+.navbar {
+    display: flex;
+    justify-content: center; 
+    gap: 20px; 
+    margin-top: 50px; 
+}
+
+.nav-button {
+    background-color: #ffffff; 
+    color: #67a92a; 
+    text-decoration: none; 
+    padding: 15px 10px; 
+    border-radius: 15px; 
+    border: 2px solid #79c562; 
+    transition: 0.3s; 
+        }
+
+       
+.paw {
+    font-size: 35px; 
+    display: block; 
+}
+
+        
+.nav-button:hover {
+    background-color: #7dd74c; 
+    color: rgb(0, 0, 0); 
+    transform: translateY(-5px); 
+        }
+
+        /* Controls the navigation button labels */
+.nav-button p {
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 0;
+        }
+
+.hover-image {
+    position: absolute;
+    width: 100px;
+    height: 100%;
+    object-fit: cover;
+    top: 0;
+    left: 80px;
+    opacity: 0;
+    transition: 0.3s;
+    z-index: 0;
+}
+.nav-button:hover .hover-image {
+    opacity: 0.4;
+}
+.nav-button .paw,
+.nav-button p {
+    position: relative;
+    z-index: 1;
+}
+
+.nav-button:hover {
+    transform: translateY(-5px);
+}
+
+p {
+    font-family: 'LazyDog';
+}
+
+.description {
+    background-color: #d4e4bd;
+
+    width: 500px;
+    padding: 10px;
+
+    font-family: Arial, LazyDog;
+    font-size: 22px;
+    line-height: 1.42;
+
+    text-align: center;
+    color: black;
+
+    margin: 0 auto;
+}
+
+.card {
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.3s;
+    border-radius: 5px;
+}
+
+img {
+  border-radius: 5px 5px 0 0;
+}
+
+.nav-button-hover {
+    background: #FFFF;
+    color: #0000;
+    transform: scale(1.1);
+}
+
+.LabradorRetriever {
+        margin-left: 100px;
+        width: 20%;
+        height: 100px;
+ }
+
+.dog-info {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+.dog-info img {
+    width: 100px;
+    height: auto;
+}
+
+
+:root {
+    --forest: #293a26;
+    --leaf: #97a97c;
+    --sage: #cfe1b9;
+    --cream: #f7f5eb;
+    --orange: #e6a14a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+        }
+
+body {
+            margin: 0;
+            background: var(--leaf);
+            color: var(--forest);
+            font-family: Arial, LazyDog;
+            animation: page-bounce-in 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+@keyframes page-bounce-in {
+    0% {
+        opacity: 0;
+        transform: translateY(-36px);
+    }
+
+    55% {
+        opacity: 1;
+        transform: translateY(10px);
+    }
+
+    75% {
+        transform: translateY(-5px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body {
+        animation: none;
+    }
+}
+
+        .breed-hero {
+            padding: 70px 6% 76px;
+            text-align: center;
+            background:
+                radial-gradient(circle at 12% 25%, rgba(255, 255, 255, 0.18) 0 5px, transparent 6px),
+                radial-gradient(circle at 88% 70%, rgba(255, 255, 255, 0.18) 0 5px, transparent 6px),
+                linear-gradient(135deg, var(--leaf), var(--sage));
+        }
+
+        .breed-hero p {
+            font-family: Arial, sans-serif;
+        }
+
+        .eyebrow {
+            margin: 0 0 12px;
+            color: var(--forest);
+            font-size: 0.78rem;
+            font-weight: bold;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+        }
+
+        .breed-hero h1 {
+            margin: 0;
+            font-family: 'LazyDog', Georgia, serif;
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 1;
+        }
+
+        .breed-hero p:last-of-type {
+            max-width: 620px;
+            margin: 20px auto 0;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .explore-link {
+            display: inline-block;
+            margin-top: 25px;
+            border-radius: 999px;
+            background: var(--forest);
+            color: var(--cream);
+            padding: 13px 22px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .explore-link:hover {
+            transform: translateY(-3px);
+            background: #40583a;
+        }
+
+        .breed-section {
+            width: min(1120px, 90%);
+            margin: 0 auto;
+            padding: 58px 0 70px;
+        }
+
+        .section-heading {
+            display: flex;
+            align-items: end;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 25px;
+        }
+
+        .section-heading h2 {
+            margin: 0;
+            font-family: 'LazyDog', Georgia, serif;
+            font-size: clamp(2rem, 4vw, 3rem);
+        }
+
+        .section-heading p {
+            margin: 0 0 5px;
+            text-align: right;
+        }
+
+        .breed-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 18px;
+        }
+
+        .breed-card {
+            display: grid;
+            grid-template-columns: minmax(190px, 0.8fr) minmax(0, 1.6fr);
+            align-items: center;
+            overflow: hidden;
+            border: 2px solid rgba(41, 58, 38, 0.12);
+            border-radius: 20px;
+            background: var(--cream);
+            box-shadow: 0 8px 18px rgba(41, 58, 38, 0.13);
+            transition: transform 0.22s, box-shadow 0.22s;
+        }
+
+        .breed-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 14px 26px rgba(41, 58, 38, 0.2);
+        }
+
+        .breed-card img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            min-height: 220px;
+            object-fit: cover;
+            border-radius: 0;
+        }
+
+        .breed-card-content {
+            padding: clamp(18px, 3vw, 28px);
+        }
+
+        .breed-traits {
+            display: inline-block;
+            margin: 0 0 10px;
+            border-radius: 999px;
+            background: var(--sage);
+            padding: 6px 11px;
+            color: var(--forest);
+            font-size: 0.76rem;
+            font-weight: bold;
+            letter-spacing: 0.04em;
+        }
+
+        .breed-card h3 {
+            margin: 0 0 9px;
+            font-family: 'LazyDog', Georgia, serif;
+            font-size: 1.65rem;
+        }
+
+        .breed-card p:last-child {
+            margin: 0;
+            color: #485344;
+            line-height: 1.6;
+        }
+
+        .breed-note {
+            margin-top: 30px;
+            border-left: 5px solid var(--orange);
+            border-radius: 0 12px 12px 0;
+            background: rgba(247, 245, 235, 0.75);
+            padding: 16px 20px;
+            line-height: 1.6;
+        }
+
+        .breed-footer {
+            background: var(--forest);
+            color: var(--cream);
+            padding: 22px 6%;
+            text-align: center;
+        }
+
+        .breed-footer p {
+            margin: 4px;
+        }
+
+        @media (max-width: 800px) {
+            .section-heading {
+                align-items: start;
+                flex-direction: column;
+            }
+
+            .section-heading p {
+                text-align: left;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .breed-hero {
+                padding: 58px 6%;
+            }
+
+            .breed-card {
+                grid-template-columns: 1fr;
+            }
+
+            .breed-card img {
+                height: 230px;
+                min-height: 0;
+            }
+        }
+            .breed-facts {
+                display: grid;
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+                gap: 22px 12px;
+                margin-top: 24px;
+                width: 100%;
+                text-align: center;
+            }
+
+            .breed-fact h4 {
+                margin: 10px 0 4px;
+            }
+
+            .breed-fact p {
+                margin: 0;
+                line-height: 1.4;
+            }
+
+            .fact-icon {
+                display: inline-grid;
+                place-items: center;
+                width: 64px;
+                height: 64px;
+                border-radius: 50%;
+                background: var(--leaf);
+                color: var(--cream);
+                font-size: 28px;
+            }
+
+            @media (max-width: 600px) {
+                .breed-facts {
+                    grid-template-columns: repeat(2, minmax(0, 1fr));
+                }
+            }
+
+        .about-header {
+            padding: 38px 6% 20px;
+            text-align: center;
+        }
+
+        .about-header p {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            font-size: 0.9rem;
+            font-weight: bold;
+            letter-spacing: 0.2em;
+        }
+
+        .about-header h1 {
+            margin: 8px 0 0;
+            font-family: 'LazyDog', Georgia, serif;
+            font-size: clamp(2.8rem, 8vw, 5.5rem);
+            line-height: 1;
+        }
+
+        .about-nav {
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 16px auto 34px;
+            padding: 0 5%;
+        }
+
+        .about-nav .nav-button {
+            position: relative;
+            overflow: hidden;
+            box-sizing: border-box;
+            width: 150px;
+            height: 90px;
+            padding: 10px 8px;
+        }
+
+        .about-nav .hover-image {
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about-nav .paw {
+            font-size: 28px;
+        }
+
+        .about-nav .nav-button p {
+            margin-top: 5px;
+        }
+
+        .about-main {
+            width: min(1050px, 90%);
+            margin: 0 auto;
+        }
+
+        .about-hero {
+            display: grid;
+            grid-template-columns: minmax(210px, 0.8fr) 1.5fr;
+            align-items: center;
+            gap: clamp(24px, 5vw, 60px);
+            padding: clamp(24px, 5vw, 56px);
+            border: 2px solid rgba(38, 53, 34, 0.1);
+            border-radius: 28px;
+            background-color: var(--cream);
+            background-image:
+                linear-gradient(rgba(247, 245, 235, 0.68), rgba(247, 245, 235, 0.68)),
+                url("Images/82815a46f3ec0f58827b7af780d4b017.jpg");
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+            box-shadow: 0 12px 28px rgba(38, 53, 34, 0.18);
+        }
+
+        .about-avatar {
+            display: block;
+            width: min(100%, 290px);
+            aspect-ratio: 1;
+            margin: 0 auto;
+            border: 9px solid var(--light-green);
+            border-radius: 50%;
+            background: var(--light-green);
+            object-fit: cover;
+            object-position: center;
+        }
+
+        .about-kicker {
+            margin: 0 0 8px;
+            color: #60734d;
+            font-family: Arial, sans-serif;
+            font-size: 0.78rem;
+            font-weight: bold;
+            letter-spacing: 0.16em;
+        }
+
+        .about-copy h2 {
+            margin: 0 0 14px;
+            font-family: 'LazyDog', Georgia, serif;
+            font-size: clamp(2rem, 5vw, 3.4rem);
+            line-height: 1.08;
+        }
+
+        .about-copy p:not(.about-kicker) {
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.75;
+        }
+
+
+        .about-sections {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 18px;
+            margin: 26px 0;
+        }
+
+        .about-section {
+            padding: 22px;
+            border-radius: 18px;
+            background: var(--cream);
+            box-shadow: 0 5px 14px rgba(38, 53, 34, 0.12);
+        }
+
+        .about-section span {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.6rem;
+        }
+
+        .about-section h3 {
+            margin: 0 0 8px;
+            font-family: 'LazyDog', Georgia, serif;
+            font-size: 1.4rem;
+        }
+
+        .about-section p {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .personalize-note {
+            margin: 0 0 38px;
+            border-left: 6px solid var(--orange);
+            border-radius: 0 14px 14px 0;
+            background: var(--cream);
+            padding: 18px 22px;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+        }
+
+        .personalize-note strong {
+            font-family: 'LazyDog', Georgia, serif;
+            font-size: 1.2rem;
+        }
+
+        .about-footer {
+            background: var(--dark-green);
+            color: var(--cream);
+            padding: 18px;
+            text-align: center;
+        }
+
+        .about-footer p {
+            margin: 5px;
+            font-family: Arial, sans-serif;
+        }
+
+        @media (max-width: 700px) {
+            .about-nav {
+                margin-bottom: 26px;
+            }
+
+            .about-hero {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .about-avatar {
+                width: min(65%, 240px);
+            }
+
+            .about-tags {
+                justify-content: center;
+            }
+
+            .about-sections {
+                grid-template-columns: 1fr;
+            }
+        }
+
+.getting-header,
+.guide-header {
+    padding: 46px 6% 20px;
+    text-align: center;
+}
+
+.getting-header .getting-eyebrow,
+.guide-header .guide-eyebrow {
+    margin: 0 0 8px;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.18em;
+}
+
+.getting-header h1,
+.guide-header h1 {
+    margin: 0;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(2.8rem, 8vw, 5rem);
+    line-height: 1.05;
+}
+
+.getting-header .getting-intro,
+.guide-header .guide-intro {
+    max-width: 760px;
+    margin: 16px auto 0;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+.getting-nav,
+.guide-nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 16px auto 32px;
+    padding: 0 5%;
+}
+
+.getting-nav .nav-button,
+.guide-nav .nav-button {
+    position: relative;
+    overflow: hidden;
+    width: 150px;
+    padding: 10px 8px;
+}
+
+.getting-nav .nav-button[aria-current="page"],
+.guide-nav .nav-button[aria-current="page"] {
+    border-color: #293a26;
+    background: #cfe1b9;
+}
+
+.getting-nav .hover-image,
+.guide-nav .hover-image {
+    left: 0;
+    width: 100%;
+}
+
+.getting-nav .paw,
+.guide-nav .paw {
+    font-size: 28px;
+}
+
+.getting-nav .nav-button p,
+.guide-nav .nav-button p {
+    margin-top: 5px;
+}
+
+.getting-main,
+.guide-main {
+    display: grid;
+    width: min(980px, 90%);
+    gap: 18px;
+    margin: 0 auto 54px;
+}
+
+.getting-section,
+.guide-section {
+    padding: clamp(20px, 4vw, 32px);
+    border: 1px solid rgba(41, 58, 38, 0.12);
+    border-radius: 16px;
+    background: #f7f5eb;
+    box-shadow: 0 5px 16px rgba(41, 58, 38, 0.1);
+}
+
+.getting-section-heading,
+.guide-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.getting-number,
+.guide-number {
+    display: grid;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 50%;
+    background: #cfe1b9;
+    color: #293a26;
+    font-family: Arial, sans-serif;
+    font-size: 1.05rem;
+    font-weight: bold;
+}
+
+.getting-section h2,
+.guide-section h2 {
+    margin: 0;
+    color: #293a26;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(1.7rem, 4vw, 2.3rem);
+}
+
+.getting-section h3,
+.guide-section h3 {
+    margin: 18px 0 6px;
+    color: #40583a;
+    font-family: Arial, sans-serif;
+    font-size: 1.05rem;
+}
+
+.getting-section p,
+.guide-section p,
+.getting-checklist li {
+    font-family: Arial, sans-serif;
+    line-height: 1.65;
+}
+
+.getting-section p,
+.guide-section p {
+    margin: 0 0 12px;
+}
+
+.getting-topic,
+.guide-topic {
+    margin-top: 17px;
+    padding-top: 15px;
+    border-top: 1px solid #dfe4d5;
+}
+
+.getting-topic h3,
+.guide-topic h3 {
+    margin-top: 0;
+}
+
+.getting-checklist {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.getting-checklist li {
+    border-radius: 9px;
+    background: #e8edde;
+    padding: 11px 13px;
+}
+
+.getting-footer,
+.guide-footer {
+    background: #293a26;
+    color: #f7f5eb;
+    padding: 18px;
+    text-align: center;
+}
+
+.getting-footer p,
+.guide-footer p {
+    margin: 5px;
+    font-family: Arial, sans-serif;
+}
+
+@media (max-width: 700px) {
+    .getting-nav,
+    .guide-nav {
+        margin-bottom: 24px;
+    }
+
+    .getting-checklist {
+        grid-template-columns: 1fr;
+    }
+}
+
+.home-page {
+    background-color: #97a97c;
+        linear-gradient(rgba(247, 245, 235, 0.58), rgba(247, 245, 235, 0.58)),
+    color: #172014;
+}
+
+.home-header {
+    padding: clamp(28px, 7vw, 64px) 5% 14px;
+    text-align: center;
+}
+
+.home-title {
+    margin: 0;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(2.8rem, 11vw, 5rem);
+    line-height: 1.05;
+}
+
+.home-tagline {
+    margin: 8px 0 0;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(1.25rem, 4vw, 2.2rem);
+    line-height: 1.25;
+}
+
+.home-divider {
+    width: min(94%, 1200px);
+    margin: 12px auto 0;
+    border: 0;
+    border-top: 4px solid #263522;
+}
+
+.home-headline {
+    margin: clamp(28px, 6vw, 56px) 5% 24px;
+    text-align: center;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(2rem, 8vw, 4.5rem);
+    line-height: 1.1;
+}
+
+.home-intro {
+    width: min(900px, 90%);
+    margin: 0 auto;
+    border-radius: 18px;
+    background: #f7f5eb;
+    background-image: url("C:\\Users\\Lee Anderson Betenio\\Desktop\\HUMCOM1\\HUMCOM1_IDA-3_Betenio_Lee Anderson\\Images\\Untitled design.png");
+    padding: clamp(18px, 4vw, 32px);
+    box-shadow: 0 6px 16px rgba(38, 53, 34, 0.15);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: clamp(1rem, 2.7vw, 1.35rem);
+    line-height: 1.65;
+}
+
+.home-nav {
+    flex-wrap: wrap;
+    width: min(1200px, 96%);
+    gap: 14px;
+    margin: 34px auto 48px;
+}
+
+.home-nav .nav-button {
+    position: relative;
+    overflow: hidden;
+    flex: 1 1 145px;
+    width: auto;
+    min-width: 128px;
+    max-width: 190px;
+    padding: 14px 8px;
+    text-align: center;
+}
+
+.home-nav .hover-image {
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-nav .paw {
+    font-size: 30px;
+}
+
+.home-nav .nav-button[aria-current="page"] {
+    border-color: #263522;
+    background: #cfe1b9;
+}
+
+@media (max-width: 420px) {
+    .home-nav {
+        width: 94%;
+        gap: 10px;
+    }
+
+    .home-nav .nav-button {
+        flex-basis: 135px;
+    }
+}
+
+.gallery-heading {
+    padding: 18px 6% 30px;
+    text-align: center;
+}
+
+.gallery-heading h1 {
+    margin: 0 0 10px;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(2.5rem, 7vw, 4.5rem);
+}
+
+.gallery-heading p {
+    margin: 0 auto;
+    max-width: 700px;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.gallery-main {
+    width: min(1120px, 90%);
+    margin: 0 auto 54px;
+}
+
+.dog-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    overflow: hidden;
+    border: 2px solid rgba(41, 58, 38, 0.12);
+    border-radius: 18px;
+    background: var(--cream);
+    box-shadow: 0 8px 18px rgba(41, 58, 38, 0.13);
+}
+
+.gallery-item img {
+    display: block;
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.gallery-info-space {
+    min-height: 76px;
+    margin: 14px;
+    border: 1px solid rgba(41, 58, 38, 0.3);
+    border-radius: 10px;
+}
+
+.gallery-footnote {
+    background: var(--forest);
+    color: var(--cream);
+    padding: 18px 6%;
+    text-align: center;
+}
+
+.gallery-footnote p {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+@media (max-width: 760px) {
+    .dog-gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .dog-gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 250px;
+    }
+}
+
+.contact-header {
+    padding: 46px 6% 20px;
+    text-align: center;
+}
+
+.contact-eyebrow {
+    margin: 0 0 8px;
+    font-family: Arial, sans-serif;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 0.18em;
+}
+
+.contact-header h1 {
+    margin: 0;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(2.8rem, 8vw, 5rem);
+    line-height: 1.05;
+}
+
+.contact-intro {
+    max-width: 760px;
+    margin: 16px auto 0;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+}
+
+.contact-nav {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 16px auto 32px;
+    padding: 0 5%;
+}
+
+.contact-nav .nav-button {
+    position: relative;
+    overflow: hidden;
+    width: 150px;
+    padding: 10px 8px;
+}
+
+.contact-nav .nav-button[aria-current="page"] {
+    border-color: #293a26;
+    background: #cfe1b9;
+}
+
+.contact-nav .hover-image {
+    left: 0;
+    width: 100%;
+}
+
+.contact-nav .paw {
+    font-size: 28px;
+}
+
+.contact-nav .nav-button p {
+    margin-top: 5px;
+}
+
+.contact-main {
+    display: grid;
+    grid-template-columns: minmax(230px, 0.75fr) minmax(320px, 1.25fr);
+    width: min(980px, 90%);
+    gap: 22px;
+    margin: 0 auto 54px;
+}
+
+.contact-details,
+.contact-form-card {
+    border: 1px solid rgba(41, 58, 38, 0.12);
+    border-radius: 18px;
+    background: #f7f5eb;
+    box-shadow: 0 8px 18px rgba(41, 58, 38, 0.13);
+}
+
+.contact-details {
+    padding: clamp(22px, 4vw, 34px);
+}
+
+.contact-details h2,
+.contact-form-card h2 {
+    margin: 0 0 14px;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.contact-details > p {
+    margin: 0 0 22px;
+    font-family: Arial, sans-serif;
+    line-height: 1.65;
+}
+
+.contact-detail {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 14px;
+}
+
+.contact-detail > span {
+    display: grid;
+    width: 46px;
+    height: 46px;
+    flex: 0 0 46px;
+    place-items: center;
+    border-radius: 50%;
+    background: #cfe1b9;
+    font-size: 21px;
+}
+
+.contact-detail h3,
+.contact-detail p {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.contact-detail h3 {
+    color: #40583a;
+    font-size: 0.95rem;
+}
+
+.contact-detail p {
+    margin-top: 3px;
+    font-size: 0.9rem;
+}
+
+.contact-form-card {
+    padding: clamp(22px, 4vw, 34px);
+}
+
+.contact-form {
+    display: grid;
+    gap: 14px;
+}
+
+.form-group {
+    display: grid;
+    gap: 7px;
+}
+
+.contact-form-note,
+.form-hint {
+    margin: 0;
+    color: #40583a;
+    font-family: Arial, sans-serif;
+    font-size: 0.85rem;
+    line-height: 1.45;
+}
+
+.contact-form-note {
+    margin: 0 0 14px;
+}
+
+.form-group label {
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    border: 2px solid #cfe1b9;
+    border-radius: 10px;
+    background: #ffffff;
+    padding: 12px 13px;
+    color: #293a26;
+    font-family: Arial, sans-serif;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-choice-group {
+    display: grid;
+    gap: 10px;
+    border: 1px solid #cfe1b9;
+    border-radius: 10px;
+    padding: 12px;
+}
+
+.form-choice-group legend {
+    padding: 0 4px;
+    font-family: Arial, sans-serif;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.form-choice-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.form-choice-options label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    font-family: Arial, sans-serif;
+}
+
+.form-choice-options input[type="radio"] {
+    accent-color: #40583a;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #40583a;
+    outline: 3px solid rgba(64, 88, 58, 0.12);
+}
+
+.contact-submit {
+    justify-self: start;
+    border: 2px solid #293a26;
+    border-radius: 999px;
+    background: #293a26;
+    color: #f7f5eb;
+    padding: 12px 22px;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.contact-submit:hover {
+    transform: translateY(-3px);
+    background: #40583a;
+}
+
+.contact-faq {
+    grid-column: 1 / -1;
+    border: 1px solid rgba(41, 58, 38, 0.12);
+    border-radius: 18px;
+    background: #f7f5eb;
+    padding: clamp(22px, 4vw, 34px);
+    box-shadow: 0 8px 18px rgba(41, 58, 38, 0.13);
+    scroll-margin-top: 20px;
+}
+
+.contact-faq h2 {
+    margin: 0 0 16px;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+
+.contact-faq-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.faq-item {
+    border-radius: 12px;
+    background: #ffffff;
+    padding: 16px;
+}
+
+.faq-item h3 {
+    margin: 0 0 8px;
+    font-family: 'LazyDog', Georgia, serif;
+    font-size: 1.25rem;
+}
+
+.faq-item p {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.contact-footer {
+    background: #293a26;
+    color: #f7f5eb;
+    padding: 18px;
+    text-align: center;
+}
+
+.contact-footer p {
+    margin: 5px;
+    font-family: Arial, sans-serif;
+}
+
+@media (max-width: 760px) {
+    .contact-main {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-faq-list {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-nav {
+        margin-bottom: 24px;
+    }
+}
